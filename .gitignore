@@ -1,0 +1,8 @@
+# Binaries and test artifacts
+/fairqueue-sim
+*.test
+*.out
+coverage.txt
+
+# Local environment
+.env
